@@ -66,7 +66,6 @@ The app will open in your browser automatically at `http://localhost:8501`
 **Tool**: AI-Assisted Development  
 **Challenge**: Build innovative creative applications using AI-assisted development paradigms.
 
-> **Development Note:** This project was initially developed using GitHub Copilot for AI-assisted coding. As Copilot credits were exhausted during development, additional AI assistant tools were utilized to complete the project. The core development workflow remained AI-assisted throughout.
 
 ## 📄 License
 MIT License - Feel free to use this project for learning and development!
